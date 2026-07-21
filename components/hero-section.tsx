@@ -7,7 +7,7 @@ import { MapPin, MessageCircle } from "lucide-react";
 
 export function HeroSection() {
   return (
-    <section className="relative w-full min-h-[100svh] md:h-[90vh] md:min-h-[600px] flex items-center justify-center overflow-hidden py-24 md:py-0">
+    <section className="relative w-full min-h-[100svh] flex items-center justify-center overflow-hidden py-24 lg:py-32">
       {/* Background Image with Blur and Overlay */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat blur-[6px] scale-105"
