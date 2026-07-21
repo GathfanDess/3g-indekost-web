@@ -7,7 +7,7 @@ import { MapPin, MessageCircle } from "lucide-react";
 
 export function HeroSection() {
   return (
-    <section className="relative w-full h-[90vh] min-h-[600px] flex items-center justify-center overflow-hidden">
+    <section className="relative w-full min-h-[100svh] md:h-[90vh] md:min-h-[600px] flex items-center justify-center overflow-hidden py-24 md:py-0">
       {/* Background Image with Blur and Overlay */}
       <div
         className="absolute inset-0 bg-cover bg-center bg-no-repeat blur-[6px] scale-105"
@@ -38,18 +38,20 @@ export function HeroSection() {
             Pilihan kos terbaik untuk mahasiswa dan karyawan. Nikmati fasilitas lengkap, lingkungan aman, dan lokasi strategis.
           </p>
 
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 w-full">
             <a href="#rooms" className={cn(buttonVariants({ size: "lg" }), "w-full sm:w-auto text-base font-semibold rounded-full px-8 py-6 shadow-lg hover:shadow-xl transition-all")}>
               Lihat Kamar
             </a>
-            <a href="https://wa.me/6282117826644" target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "w-full sm:w-auto text-base font-semibold rounded-full px-8 py-6 bg-white/10 text-white border-white/20 hover:bg-white/20 backdrop-blur-sm transition-all")}>
-              <MessageCircle className="mr-2 h-5 w-5" />
-              WhatsApp
-            </a>
-            <a href="https://www.instagram.com/3g_indekost/" target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "w-full sm:w-auto text-base font-semibold rounded-full px-8 py-6 bg-white/10 text-white border-white/20 hover:bg-white/20 backdrop-blur-sm transition-all")}>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-5 w-5"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
-              Instagram
-            </a>
+            <div className="flex flex-row w-full sm:w-auto gap-4">
+              <a href="https://wa.me/6282117826644" target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "flex-1 sm:flex-none text-sm sm:text-base font-semibold rounded-full px-2 sm:px-8 py-6 bg-white/10 text-white border-white/20 hover:bg-white/20 backdrop-blur-sm transition-all")}>
+                <MessageCircle className="mr-2 h-4 w-4 sm:h-5 sm:w-5" />
+                WhatsApp
+              </a>
+              <a href="https://www.instagram.com/3g_indekost/" target="_blank" rel="noopener noreferrer" className={cn(buttonVariants({ size: "lg", variant: "outline" }), "flex-1 sm:flex-none text-sm sm:text-base font-semibold rounded-full px-2 sm:px-8 py-6 bg-white/10 text-white border-white/20 hover:bg-white/20 backdrop-blur-sm transition-all")}>
+                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mr-2 h-4 w-4 sm:h-5 sm:w-5"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+                Instagram
+              </a>
+            </div>
           </div>
         </motion.div>
 
